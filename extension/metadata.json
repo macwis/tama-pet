@@ -1,0 +1,9 @@
+{
+  "uuid": "tama-pet@local",
+  "name": "Tama Pet",
+  "description": "A tiny pixel-art pet that lives in your top bar, hatches from an egg and wanders around your desktop.",
+  "shell-version": [
+    "50"
+  ],
+  "version": 1
+}
